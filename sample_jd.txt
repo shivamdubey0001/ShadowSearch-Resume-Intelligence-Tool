@@ -1,0 +1,47 @@
+Job Title: Python Developer (Mid-Level)
+
+Requirements:
+- 2+ years experience with Python and Django framework
+- Strong knowledge of REST API development
+- Experience with AWS services (EC2, S3, Lambda)
+- Proficiency in Git version control
+- Familiarity with Docker containerization
+- Database skills (PostgreSQL/MongoDB)
+- Ability to write clean, maintainable code
+
+Nice-to-Have:
+- Experience with CI/CD pipelines
+- Knowledge of React or Vue.js
+- Understanding of microservices architecture
+
+Responsibilities:
+- Develop and maintain web applications using Django
+- Design and implement RESTful APIs
+- Collaborate with team using Git workflows
+- Deploy applications on AWS infrastructure
+- Optimize database queries for performance
+- Participate in code reviews
+
+What We Offer:
+- Competitive salary
+- Flexible work hours
+- Health insurance
+Software Engineer - Python Developer
+
+REQUIREMENTS:
+- 2+ years experience in Python development
+- Strong knowledge of Django or Flask frameworks
+- Experience with REST API development
+- Knowledge of Git version control
+- Database experience (PostgreSQL, MySQL)
+- Cloud platform experience (AWS, Azure)
+- Docker containerization skills
+- Testing framework knowledge
+- Agile development methodology
+- Strong problem-solving abilities
+
+PREFERRED:
+- Machine learning experience
+- CI/CD pipeline setup
+- Microservices architecture
+- React or Angular frontend skills

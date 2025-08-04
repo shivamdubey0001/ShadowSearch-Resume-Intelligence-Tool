@@ -1,0 +1,22 @@
+# Core Requirements
+nltk==3.8.1
+spacy==3.7.2
+python-dotenv==1.0.0
+rich==13.7.0
+
+# NLP/Text Processing
+textblob==0.17.1
+gensim==4.3.2
+scikit-learn==1.3.2
+
+# CLI/File Handling
+click==8.1.7
+pyyaml==6.0.1
+
+# Optional (Uncomment for future features)
+# PyPDF2==3.0.1       # For PDF resume parsing
+# streamlit==1.28.0   # For web interface
+# python-magic==0.4.27 # For file type detection
+rich==13.7.0
+nltk==3.8.1
+textblob==0.17.1

@@ -1,0 +1,50 @@
+John Doe
+Software Developer
+Contact: john.doe@email.com | (123) 456-7890
+
+SUMMARY:
+Passionate Python developer with 2 years of experience in building web applications. Assisted in developing REST APIs and worked with Django framework. Led a team of 3 interns during college hackathons.
+
+EXPERIENCE:
+- Developed Python scripts to automate data processing tasks (2022-2023)
+- Worked with AWS services like EC2 and S3 for deployment
+- Helped optimize database queries in PostgreSQL
+- Participated in code reviews and bug fixing
+
+PROJECTS:
+1. E-commerce Website (Django)
+   - Built product listing pages
+   - Assisted in implementing payment gateway
+   - Worked with team of 5 developers
+
+2. Task Automation Tool (Python)
+   - Created scripts to automate report generation
+   - Reduced manual work by 70%
+
+SKILLS:
+Python, Django, PostgreSQL, Basic AWS
+
+EDUCATION:
+B.Tech in Computer Science - XYZ University (2018-2022)
+
+ADDITIONAL:
+- Won 1st prize in college hackathon
+- Active open-source contributor on GitHub
+Shivam Dubey
+Software Developer
+
+EXPERIENCE:
+Led development of Python automation scripts that improved workflow efficiency by 30%.
+Designed and implemented Django web applications for client projects.
+Managed a team of 3 developers during college hackathon competitions.
+Created REST APIs using Flask framework for data processing applications.
+
+SKILLS:
+- Programming: Python, JavaScript, HTML/CSS
+- Frameworks: Django, Flask, React
+- Tools: Git, Docker, AWS
+- Databases: PostgreSQL, MongoDB
+
+EDUCATION:
+Bachelor of Technology in Computer Science
+Participated in multiple coding competitions and hackathons.
